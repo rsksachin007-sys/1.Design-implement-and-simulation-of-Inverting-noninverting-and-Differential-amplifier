@@ -74,35 +74,58 @@ Choose R1 = 1kΩ, Rf=10kΩ
  
 **PIN DIAGRAM:**
 
+<img width="517" height="234" alt="WhatsApp Image 2026-12-07 at 9 34 12 PM" src="https://github.com/user-attachments/assets/1bb66c6a-6e67-412b-9e0e-51fd8b15c6bf" />
+
 **INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+  
+<img width="589" height="328" alt="WhatsApp Image 2026-12-07 at 9 34 12 PM (1)" src="https://github.com/user-attachments/assets/010f035b-8938-4db4-9fd0-3da6fd4125fa" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1088" alt="WhatsApp Image 2026-12-07 at 9 34 14 PM" src="https://github.com/user-attachments/assets/e31eb141-2c2b-460e-9f62-0a4cc69388af" />
+GRAPH
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-07 at 9 42 22 PM" src="https://github.com/user-attachments/assets/26150daa-3387-4374-b126-8478ef5457f6" />
+<img width="1600" height="1486" alt="image" src="https://github.com/user-attachments/assets/a71a0573-8ae4-4d72-892b-acfa244c7411" />
 
 
   **TABULATION:**
- 
+  
+ <img width="613" height="400" alt="WhatsApp Image 2026-12-07 at 9 34 12 PM (2)" src="https://github.com/user-attachments/assets/f8df49a3-1edb-4d3a-96fe-84c98227231e" />
+
 
 **MODEL CALCULATION:**
+<img width="1280" height="868" alt="image" src="https://github.com/user-attachments/assets/e6cc02b1-0da7-41dd-8f69-45d37b6f2cd0" />
 
 **NON INVERTING AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="932" alt="WhatsApp Image 2026-12-07 at 9 34 14 PM (1)" src="https://github.com/user-attachments/assets/6481ccd6-dc50-4291-a8c4-4a69d4efb3bd" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="1088" alt="WhatsApp Image 2026-12-07 at 9 34 14 PM" src="https://github.com/user-attachments/assets/7bb3496d-b668-4a3d-83c6-acfbee85e93e" />
+GRAPH
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/36484814-3bab-4bc6-885b-ddeba35e3e10" />
+<img width="1317" height="1600" alt="image" src="https://github.com/user-attachments/assets/60fab30a-040e-43ea-b272-b02799f19ace" />
 
 
   **TABULATION:**
+<img width="1600" height="837" alt="WhatsApp Image 2026-12-07 at 9 34 14 PM (2)" src="https://github.com/user-attachments/assets/eac21659-ef99-4fc0-ac29-bdcbf994977e" />
 
   **DIFFERENTIAL AMPLIFIER:**
   **CIRCUIT DIAGRAM**
+<img width="1600" height="1002" alt="WhatsApp Image 2026-12-07 at 9 34 15 PM" src="https://github.com/user-attachments/assets/4883a66e-fde0-41a3-b936-33962f386757" />
 
 
   **MODEL GRAPH:**
+<img width="1600" height="855" alt="WhatsApp Image 2026-12-07 at 9 34 15 PM (1)" src="https://github.com/user-attachments/assets/2b015fe4-3a76-4ce2-9432-5ab4f2753a0c" />
+GRAPH
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/72dbb872-0c0f-4028-874f-7aac4f61f510" />
 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/6a993e69-23d3-4d1d-9b8c-09e9149a55bd" />
 
   **TABULATION:**
+<img width="1324" height="777" alt="WhatsApp Image 2026-12-07 at 9 34 15 PM (2)" src="https://github.com/user-attachments/assets/c9bd43ef-3207-4512-97d6-32e8405bcfd4" />
 
 **LT-SPICE Tool:PROCEDURE:**
 •	Double click on LT-Spice icon.
@@ -113,9 +136,6 @@ Choose R1 = 1kΩ, Rf=10kΩ
 •	Click on the run option ->click advanced open ->select Ac analysis->enter the amplitude time delay stop time value.
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
  
-  **LT SPICE**
-  **CIRCUIT and Waveform**
-  
 
 **RESULT:**
 Thus the Inverting, Non-Inverting and Differential Amplifiers are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
